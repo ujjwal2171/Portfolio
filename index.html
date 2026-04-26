@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, minimal-ui">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Ujjwal Raj — Front-end Web Developer. Portfolio showcasing skills, projects and contact.">
+    <title>Ujjwal Raj Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css?family=Fjalla+One&amp;display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@mdi/font@4.x/css/materialdesignicons.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/vuetify@2.x/dist/vuetify.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+      /* small, safe defaults */
+      html { scroll-behavior: smooth; }
+      a:focus { outline: 3px solid #1976d2; outline-offset: 2px; }
+      .skip-link { position: absolute; left: -999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+      .skip-link:focus { left: 1rem; top: 1rem; width: auto; height: auto; background:#fff; padding:.5rem; z-index:100; }
+    </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <nav aria-label="Primary navigation">
+      <div class="toolbar" role="navigation">
+        <ul class="nav-list" style="list-style:none;display:flex;gap:0.5rem;padding:0;margin:0;">
+          <li><a class="phont" href="#skills">Skills</a></li>
+          <li><a class="phont" href="#recent">Recent</a></li>
+          <li><a class="phont" href="#hobbies">Hobbies</a></li>
+          <li><a class="phont" href="#contact">Let's Talk</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="main" role="main">
+    <section class="hero centre" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="me">Ujjwal Raj</h1>
+      <h2 class="skill">Front-end Web Developer</h2>
+      <div class="bio">
+        <p>
+          Ujjwal Raj is a passionate web developer with expertise in creating dynamic and responsive websites.
+          He has a Bachelor of Technology in Computer Science and specializes in <strong>HTML, CSS & JavaScript</strong>.
+          Focused on attention to detail, problem-solving and delivering user-friendly web solutions while staying current with industry trends.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="skill1" aria-labelledby="skills-title">
+      <h2 id="skills-title">#Skills</h2>
+      <div class="container">
+        <article class="items">
+          <h3 class="grey">JavaScript</h3>
+          <p>JavaScript is a dynamic language used on front-end and back-end. Frameworks include React, Angular, Vue and Node.</p>
+        </article>
+        <article class="items">
+          <h3 class="grey">CSS</h3>
+          <p>CSS controls layout, colors and visual appearance of web pages. It separates content from design for easier maintenance.</p>
+        </article>
+        <article class="items">
+          <h3 class="grey">HTML</h3>
+          <p>HTML defines the structure of web pages. HTML5 is the current standard and provides semantic elements for accessibility.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="recent" class="skill1" aria-labelledby="recent-title">
+      <h2 id="recent-title">#Recent</h2>
+      <div class="container">
+        <article class="items">
+          <h3 class="grey">Calculator</h3>
+          <p>Simple calculator built with HTML, CSS and JavaScript. <a class="link" href="https://github.com/ujjwal2171/Calculator" target="_blank" rel="noopener noreferrer"><i class="ri-arrow-right-up-line"></i> Repo</a></p>
+        </article>
+        <article class="items">
+          <h3 class="grey">Amazon Landing Page</h3>
+          <p>Amazon India landing page clone using HTML and CSS. <a class="link" href="https://github.com/ujjwal2171/Amazon-Clone" target="_blank" rel="noopener noreferrer"><i class="ri-arrow-right-up-line"></i> Repo</a></p>
+        </article>
+        <article class="items">
+          <h3 class="grey">Library Management System</h3>
+          <p>A Library Management System build with MySQL. <a class="link" href="https://github.com/ujjwal2171/Library-Management-Sys" target="_blank" rel="noopener noreferrer"><i class="ri-arrow-right-up-line"></i> Repo</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="hobbies" class="skill1" aria-labelledby="hobbies-title">
+      <h2 id="hobbies-title">#Hobbies</h2>
+      <div class="container">
+        <div class="items"><h3 class="grey">Volleyball</h3><p>Team sport played by two teams of six players separated by a net.</p></div>
+        <div class="items"><h3 class="grey">Carrom</h3><p>Table-top game of Indian origin played by flicking discs into board corners.</p></div>
+        <div class="items"><h3 class="grey">Cycling</h3><p>Aerobic activity with many health benefits and eco-friendly transport.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="skill1" aria-labelledby="contact-title">
+      <h2 id="contact-title">#Let's Talk</h2>
+      <p class="cont email"><a href="mailto:ujjwalraj2171@gmail.com">ujjwalraj2171@gmail.com</a></p>
+      <p class="phone cont"><a href="tel:+917050123819">+91 7050 123 819</a></p>
+
+      <div class="button-set" role="group" aria-label="Social links">
+        <a class="aboutme" href="https://github.com/ujjwal2171" target="_blank" rel="noopener noreferrer">Github</a>
+        <span class="aboutme">|</span>
+        <a class="aboutme" href="https://www.instagram.com/ujjwal_raj_yo" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p id="footer-year">&copy; <span id="year">2026</span> Ujjwal Raj. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // set current year
+    (function(){ const y = new Date().getFullYear(); document.getElementById('year').textContent = y; })();
+  </script>
+</body>
+</html>
